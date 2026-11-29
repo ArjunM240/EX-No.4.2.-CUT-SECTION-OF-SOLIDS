@@ -11,37 +11,68 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+STEP 1: 
+● Open CREATE , select Construction line 
+● Draw the central reference line from origin (0,0) vertically upward 
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="352" height="206" alt="image" src="https://github.com/user-attachments/assets/b051ce6c-d2bf-46b9-a8a6-9e8ac3a7cce5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+Step 2: 
+● Draw a horizontal line extending outward from the bottom of the 
+central reference  line to a distance of 1.366 m.
+● At the outer end of this line, draw a vertical line upwards with a 
+length of 0.148 m to define the base thickness. 
+● Draw an angled line tapering back toward the center stem, ending 
+at a horizontal offset of 0.123 m from the centerline.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="668" height="250" alt="image" src="https://github.com/user-attachments/assets/a6cb4ac3-9313-4826-a724-85e49d254f59" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+Step 3: 
+● From the inner point of the base taper, draw a vertical line 
+extending straight upwards by 1.501 m. 
+● Keep this line parallel to the central construction axis at a constant 
+radial offset of 0.123 m. 
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="581" height="630" alt="image" src="https://github.com/user-attachments/assets/d6b79adc-23f1-44f3-88b3-cec1eaf15fc9" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+Step 4: 
 
-7.Use extrude option to convert 3D model from sketch
+● Open CREATE, select circle(centre diameter circle).
+● Draw a outer  circle of radius 2.261 m , (1.501+1.986=3.487) m 
+vertically and  
+0.721m horizontally from origin(0,0). 
+● Draw inner circle of radius 2.113m from the same centre point of 
+outer circle.
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+<img width="687" height="283" alt="image" src="https://github.com/user-attachments/assets/95489d64-2953-4ef6-9f32-d93fdf7fda08" />
 
- 8.Use revolve option to convert 2D to 3D.
+Step 5: 
+● Open MODIFY, select Trim. 
+● Trim the required sketch with proper dimension, select “Finish 
+sketch”.
+Profile: Click on the closed half-profile created 
+Axis: Select the central vertical construction line. 
+Type: Set to Angle with a value of 
+360◦
+Operation: Select New Body. 
+
+<img width="748" height="622" alt="image" src="https://github.com/user-attachments/assets/34826f50-8a06-41cd-b045-22ffc71cab9e" />
+
+● Use Fillet at the extreme end of the stem. 
  
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+ 
+STEP 5: 
+● Open INSPECT, SELECT Section Analysis and select plane to cut 
+the section of the 3D model.
 
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+<img width="701" height="508" alt="image" src="https://github.com/user-attachments/assets/23217336-ee33-48cd-987a-335b6020b1bd" />
 
 ## OUTPUT:
+
+<img width="731" height="512" alt="image" src="https://github.com/user-attachments/assets/459219b5-0b51-427c-a42a-ecee1fd9e6a4" />
+
+<img width="712" height="782" alt="image" src="https://github.com/user-attachments/assets/5f773c46-948b-42a9-8f94-af2bd7ec55e4" />
 
 
 ## RESULT:
