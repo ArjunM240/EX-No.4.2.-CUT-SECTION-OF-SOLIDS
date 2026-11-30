@@ -1,5 +1,7 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## Name : Arjun M
+## Reg no : 26017171
+## DATE:05/11/2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
